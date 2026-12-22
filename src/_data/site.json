@@ -1,0 +1,21 @@
+{
+  "name": "AI IftiStudios",
+  "tagline": "Make viral AI videos with free tools",
+  "description": "Free AI video master prompts and step-by-step tutorials for viral AI videos: fruit dramas, Roblox stories, short drama series and animated films, made with free tools.",
+  "url": "https://aiiftistudios.pages.dev",
+  "youtube": "https://www.youtube.com/@graciedoesai",
+  "youtubeSubscribe": "https://www.youtube.com/@graciedoesai?sub_confirmation=1",
+  "email": "iffisatti100@gmail.com",
+  "adsenseClient": "",
+  "web3formsKey": "",
+  "year": 2026,
+  "postsPerPage": 9,
+  "youtubeChannelId": "UC3cZ5ZX50RgqSYkZ6L6oa7Q",
+  "articleWriter": {
+    "provider": "gemini",
+    "model": "gemini-3.8-flash"
+  },
+  "googleSiteVerification": "",
+  "promptsFolderId": "",
+  "allPromptsDocId": "1wQLWuIfhWd4RuPLJGcKv-Mbn08L4zkN3G6bkc5x63ZM"
+}

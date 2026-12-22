@@ -1,0 +1,20 @@
+<section class="newsletter">
+  <div class="newsletter-inner">
+    <div>
+      <p class="eyebrow">Free every week</p>
+      <h2>Get every new master prompt <em>first</em>.</h2>
+      <p class="muted">One email when a new prompt drops. No spam, unsubscribe anytime.</p>
+    </div>
+    {# Sent by Web3Forms to the inbox set up for the key in site.json (web3formsKey) #}
+    <form class="newsletter-form" name="newsletter" method="POST" action="https://api.web3forms.com/submit">
+      <input type="hidden" name="access_key" value="{{ site.web3formsKey }}">
+      <input type="hidden" name="subject" value="New newsletter signup on the AI IftiStudios website">
+      <input type="hidden" name="from_name" value="AI IftiStudios website">
+      <input type="hidden" name="redirect" value="{{ site.url }}/thanks/">
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="sr-only" for="nl-email-{{ nlId or 'main' }}">Email address</label>
+      <input id="nl-email-{{ nlId or 'main' }}" type="email" name="email" placeholder="you@email.com" required autocomplete="email">
+      <button class="btn btn-primary" type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>

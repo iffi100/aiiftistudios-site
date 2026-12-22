@@ -1,0 +1,104 @@
+---
+layout: layouts/base.njk
+title: "Free AI Video Master Prompts & Tutorials"
+description: "Make viral AI videos with free tools: master prompts and step-by-step tutorials for AI fruit dramas, Roblox stories, short drama series and animated films."
+---
+<section class="hero">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Tutorials · Master prompts · AI video</p>
+      <h1>Make <em>viral</em> AI videos with free tools.</h1>
+      <p class="lead">Copy-paste master prompts and step-by-step tutorials for AI fruit dramas, Roblox stories, short drama series and animated films, built with Claude, Gemini, Higgsfield, Google Flow and more.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary btn-lg" href="/blog/">Get free master prompts</a>
+        <a class="btn btn-ghost btn-lg" href="{{ site.youtube }}" target="_blank" rel="noopener">Watch on YouTube</a>
+      </div>
+      <ul class="hero-stats">
+        <li><strong>{{ collections.posts.length }}</strong><span>free master prompts</span></li>
+        <li><strong>100%</strong><span>free-tier friendly</span></li>
+        <li><strong>1</strong><span>prompt per full video</span></li>
+      </ul>
+    </div>
+    <div class="hero-orb" aria-hidden="true">
+      <div class="orb-halo"></div>
+      <div class="orb-ring"></div>
+      <div class="orb-ring orb-ring-2"></div>
+      {# Intro: the avatar turns from his back to the front and folds his arms. Plays on every page load,
+         then stays on the last frame. Reduced motion or no video → the final pose as a still. #}
+      <video class="orb-avatar orb-video" muted playsinline preload="auto" width="640" height="640"
+             poster="/assets/img/hero-start.jpg" data-end="/assets/img/hero-end.jpg">
+        <source src="/assets/img/hero-intro.mp4" type="video/mp4">
+      </video>
+      <span class="orb-pill pill-red">Tutorials</span>
+      <span class="orb-pill pill-yellow">Master prompts</span>
+      <span class="orb-pill pill-dark">AI video</span>
+      <span class="orb-spark s1"></span><span class="orb-spark s2"></span><span class="orb-spark s3"></span>
+    </div>
+  </div>
+</section>
+
+<section class="tools-strip" aria-label="Tools we teach">
+  <div class="container tools-row">
+    <span class="muted">Workflows for</span>
+    <span>Claude</span><span>ChatGPT</span><span>Gemini</span><span>Higgsfield</span><span>Google Flow</span><span>HappyWan</span><span>ElevenLabs</span><span>CapCut</span>
+  </div>
+</section>
+
+<section class="section container">
+  <div class="section-head">
+    <div>
+      <p class="eyebrow">Latest master prompts</p>
+      <h2>Copy the prompt. Make the video.</h2>
+    </div>
+    <a class="link-arrow" href="/blog/">See all prompts →</a>
+  </div>
+  <div class="grid">
+    {% for post in collections.posts | limit(3) %}{% include "partials/card.njk" %}{% endfor %}
+  </div>
+</section>
+
+<section id="how" class="section container">
+  <div class="section-head center">
+    <div>
+      <p class="eyebrow">How it works</p>
+      <h2>From idea to finished video in three steps</h2>
+    </div>
+  </div>
+  <ol class="steps">
+    <li>
+      <span class="step-num">01</span>
+      <h3>Watch the tutorial</h3>
+      <p class="muted">Every prompt comes with a full YouTube walkthrough, from the first idea to the final edit.</p>
+    </li>
+    <li>
+      <span class="step-num">02</span>
+      <h3>Copy the master prompt</h3>
+      <p class="muted">One prompt gives you the story, scene breakdown, image prompts, video prompts and captions.</p>
+    </li>
+    <li>
+      <span class="step-num">03</span>
+      <h3>Generate &amp; publish</h3>
+      <p class="muted">Create consistent characters and scenes with free-tier tools, edit, and post your video.</p>
+    </li>
+  </ol>
+</section>
+
+{% include "partials/newsletter.njk" %}
+
+<section id="services" class="section container">
+  <div class="services">
+    <div class="services-copy">
+      <p class="eyebrow">For brands &amp; businesses</p>
+      <h2>Need AI videos made <em>for</em> you?</h2>
+      <p class="muted">We create scroll-stopping AI content for brands: UGC-style ads, product videos, animated stories and music videos. Now taking a limited number of projects.</p>
+      <a class="btn btn-primary" href="/contact/">Start a project</a>
+    </div>
+    <ul class="services-list">
+      <li><a class="service-link" href="/contact/?service=ugc"><h3>UGC-style ads <span aria-hidden="true">→</span></h3><p class="muted">AI creator-style ads for TikTok, Reels and Shorts.</p></a></li>
+      <li><a class="service-link" href="/contact/?service=product"><h3>Product videos <span aria-hidden="true">→</span></h3><p class="muted">Cinematic product shots and launch videos.</p></a></li>
+      <li><a class="service-link" href="/contact/?service=animated"><h3>Animated stories <span aria-hidden="true">→</span></h3><p class="muted">Consistent characters and series for your brand.</p></a></li>
+      <li><a class="service-link" href="/contact/?service=music"><h3>Music videos <span aria-hidden="true">→</span></h3><p class="muted">AI visuals cut to your track.</p></a></li>
+    </ul>
+  </div>
+</section>
